@@ -87,13 +87,13 @@
     /* ----- Your assistant's main colors ----- */
     --primary-color: #00E304;   /* Main brand color (deep violet). Used in the header gradient, user message bubbles, buttons, the outline around a box you click into, and the 1st typing dot. */
     --secondary-color: #A5C519; /* Partner color (almost black). It is the second half of every gradient (header, user bubbles, buttons) and the 2nd typing dot. Try a bright color like #e05cc8 (pink) for a bolder look. */
-    --accent: #ffd166;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
+    --accent: #ad42d1;          /* Highlight color (sunny yellow). Used for headings inside the bot's replies and the 3rd typing dot. */
 
     /* ----- Backgrounds & text ----- */
     --background: #00cfd4;      /* The color behind the whole page (dark navy). */
     --surface: #00cfd4;         /* The color of the big cards: the chat box. */
     --surface-2: #8aeb13;       /* A slightly lighter color for "inner" areas: the bot's message bubbles and the typing boxes. */
-    --text-primary: #ff5900;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
+    --text-primary: #ff6f00;    /* Main text color (almost white). If you make the backgrounds light, make this dark! */
     --text-secondary: #FF8D00;  /* Softer text color (light lavender) for labels and small notes. */
 
     /* ----- The emoji your assistant uses as its face ----- */
